@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c1f8f475-e044-4e5f-97a2-12114d9ad797" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../client/my app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/public/vite.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/src/App.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/src/assets/react.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/src/main.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../client/my app/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/server.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myapp/src/main/java/com/itppiainfotech/inventoryApp/controller/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myapp/src/main/java/com/itppiainfotech/inventoryApp/services/ProductService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/JournalApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/main/java/com/itppiainfotech/inventoryApp/InventoryApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/controller/BaseEntryControllerV2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/controller/Controller.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/controller/HealthCheck.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/entity/BaseEntry.java" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/main/java/com/itppiainfotech/inventoryApp/entity/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/entity/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/repository/BaseEntryRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/main/java/com/itppiainfotech/inventoryApp/repository/ProductRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/repository/UserRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/servises/BaseEntryServise.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/java/net/engineeringdigest/journalApp/servises/UserServise.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/myapp" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="34lwdpLAbiCgOpBJW796KGGtEsa" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c1f8f475-e044-4e5f-97a2-12114d9ad797" name="Changes" comment="" />
+      <created>1761801556853</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761801556853</updated>
+    </task>
+    <servers />
+  </component>
+</project>

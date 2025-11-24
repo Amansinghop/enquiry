@@ -1,0 +1,19 @@
+.productsection{
+    display: flex;
+    flex-direction: row;
+    
+}
+.add-product-button-div{
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 10px 20px;
+
+}
+.add-product-button{
+    background-color: #ff7a18;
+    
+    border-radius: 20px;
+    cursor: pointer;
+    height: 40px;
+    width: 100px;
+}

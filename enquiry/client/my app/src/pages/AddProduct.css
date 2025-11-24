@@ -1,0 +1,27 @@
+.form-box{
+    display: flex;
+    flex-direction: column;
+    padding: 2% 20%;
+}
+.form-field{
+
+
+}
+.form-lebal{
+    font-size: 15px;
+}
+.form-input{
+    width: 100%;
+    height: 25px;
+ 
+    border-radius: 10px solid black;
+}
+.add-product-headding{
+    margin-left: 20%;
+}
+.button-box{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    margin: 5px 20%;
+}
