@@ -10,6 +10,7 @@ export default function MenuBar({ active, onChange }) {
     { id: "categories", label: "Categories" },
     { id: "stock", label: "Stock" },
     { id: "sales", label: "Sales" },
+    { id: "purchase", label: "Purchase" },
     { id: "reports", label: "Reports" },
   ];
   function handalClick(tabId) {

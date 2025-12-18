@@ -1,12 +1,13 @@
 import React from "react";
-import "./CategoryCard.css";
 import CategoryService from "../service/CategoryService";
-const CategoryCard = ({ category, onCategoryDeleted }) => {
+import "./CategoryCard.css";
+
+const CategoryCard = ({ category, onCategoryDeleted, onEditCategory }) => {
   const deleteCategory = async (e, id) => {
     e.preventDefault();
 
     const isConfirmed = window.confirm(
-      `Are you sure you want to delete "${category.name}"?`
+      `Are you sure you want to delete "${category.name}"? This action cannot be undone.`
     );
 
     if (!isConfirmed) return;
@@ -17,37 +18,61 @@ const CategoryCard = ({ category, onCategoryDeleted }) => {
       if (onCategoryDeleted) {
         onCategoryDeleted(id);
       }
-      alert("Category deleted successfully!");
     } catch (error) {
       console.error("Error deleting category:", error);
-      alert("Failed to delete product. Please try again.");
+      alert("Failed to delete category. Please try again.");
     }
   };
+
+  const handleEdit = (e, id) => {
+    e.preventDefault();
+    if (onEditCategory) {
+      onEditCategory(id);
+    }
+  };
+
   return (
-    <>
-      <div className="categorycard">
-        <div className="category-info">
-          <h3> {category.name}</h3>
-          <p>{category.description}</p>
-        </div>
-        <div className="button-box">
+    <div className="category-card">
+      <div className="category-header">
+        <h3 className="category-name">{category.name}</h3>
+        <div className="category-actions">
           <button
-            className="delete-button"
-            onClick={(e) => {
-              deleteCategory(e, category.id);
-            }}
+            className="edit-btn"
+            onClick={(e) => handleEdit(e, category.id)}
+            title="Edit Category"
           >
-            Delete
+            ✏️
+          </button>
+          <button
+            className="delete-btn"
+            onClick={(e) => deleteCategory(e, category.id)}
+            title="Delete Category"
+          >
+            🗑️
           </button>
         </div>
       </div>
-    </>
+
+      <div className="category-description">
+        {category.description || "No description provided"}
+      </div>
+
+      <div className="category-footer">
+        <span className="category-id">ID: {category.id}</span>
+        <span className="created-date">
+          📅 {new Date(category.createdAt).toLocaleDateString()}
+        </span>
+      </div>
+    </div>
   );
 };
+
 CategoryCard.defaultProps = {
   category: {
-    name: "Default Name",
+    id: 0,
+    name: "Default Category",
     description: "Default Description",
+    createdAt: new Date().toISOString(),
   },
 };
 
